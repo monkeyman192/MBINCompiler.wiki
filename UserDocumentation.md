@@ -6,8 +6,7 @@ In either case, the output file will have the same name and location as the inpu
 
 **NOTE 1:** _You CANNOT drag multiple files to MBINCompiler. It assumes that the 2nd path is the output location and will overwrite the file!_  
 
-**NOTE 2:** _It's also possible to drag a folder to MBINCompiler and it will process all files but this behaviour is UNDEFINED for drag and drop._  
-_A separate output location must be specified on the command line._
+**NOTE 2:** _It's also possible to drag a folder to MBINCompiler and it will process all files but this behaviour is UNDEFINED for drag and drop. A separate output location must be specified on the command line._  
 _See the [Command Line Syntax](#command-line-syntax) section below for advanced options._  
 
 
