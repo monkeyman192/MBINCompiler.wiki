@@ -22,7 +22,7 @@ _See the [Command Line Syntax](#command-line-syntax) section below for advanced 
 > Display the command line help info.  
 
 `MBINCompiler.exe [-v | --version]`  
-> Display the MBINCompiler (libMBIN) version that is being used.  
+> Display the version of MBINCompiler (libMBIN).  
 >
 > If the **-v** option is used, the version info will be displayed in compact format, suitable for automation.  
 > If the **--version** option is used, the version info will be displayed in a human-friendly format with text description.  
