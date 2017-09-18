@@ -1,3 +1,9 @@
+## Description
+MBINCompiler is a modding tool for [No Man's Sky](https://www.nomanssky.com/) (_NMS_).
+It allows NMS modders to convert MBIN assets from the normal binary format to a more human friendly
+text/EXML format that can be edited in a text editor then converted back to binary format and used by the game.
+
+
 ## General Usage
 By default, you can simply drag and drop an MBIN or EXML file onto MBINCompiler.  
 
