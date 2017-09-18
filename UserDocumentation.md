@@ -18,8 +18,18 @@ _See the [Command Line Syntax](#command-line-syntax) section below for advanced 
 
 `MBINCompiler.exe [-v | --version]`  
 > Display the MBINCompiler (libMBIN) version that is being used.  
-> If the *-v* option is used, the version info will be displayed in compact format, suitable for automation.  
-> If the *--version* option is used, the version info will be displayed in a human-friendly format with text description.  
+>
+> If the **-v** option is used, the version info will be displayed in compact format, suitable for automation.  
+> If the **--version** option is used, the version info will be displayed in a human-friendly format with text description.  
+
+`MBINCompiler.exe [InputFilePath] [-v | --version]`  
+> Display the MBINCompiler (libMBIN) version that was used to compile the MBIN file specified at **InputFilePath**.  
+>
+> If the **-v** option is used, the version info will be displayed in compact format, suitable for automation.  
+> If the **--version** option is used, the version info will be displayed in a human-friendly format with text description.  
+>
+> This only works for MBIN files that have been compiled with MBINCompiler v1.13+.  
+> All vanilla and pre-1.13 MBINs will report version `0.0.0.0`.  
 
 `MBINCompiler.exe [InputFilePath]`  
 > For drag and drop. Decompile the MBIN or compile the EXML specified by **InputFilePath**.  
@@ -35,8 +45,3 @@ _See the [Command Line Syntax](#command-line-syntax) section below for advanced 
 > **NOTE:**  
 > _This will overwrite all MBIN files with recompiled versions! Some files may not recompile correctly and you will break your assets._  
 > This option is not recommended. Make sure you have a backup of your assets before using this option!_  
-
-`MBINCompiler.exe [InputFilePath] [-v | --version]`  
-> Display the MBINCompiler (libMBIN) version that was used to compile the MBIN specified at **InputFilePath**.  
-> This only works for MBIN files that have been compiled with MBINCompiler v1.13+.  
-> All vanilla and pre-1.13 MBINs will report version `0.0.0.0`.  
