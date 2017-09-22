@@ -5,4 +5,4 @@
 
 Most core/base modules, but not all, gets no adjacent bonus for themselves and gives a lesser bonus instead of the regular one to any adjacent module
 
--Ket 1.37
+-v.1.37 Ket
