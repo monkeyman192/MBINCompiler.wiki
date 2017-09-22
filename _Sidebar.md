@@ -4,6 +4,7 @@
 [Download Older Releases](monkeyman192/MBINCompiler/releases)  
   
 [User Documentation](User-Documentation)  
-[Project Documentation](Project-Documentation)  
+[Community Notes](Community-Notes)
 
+[Project Documentation](Project-Documentation)  
 [Road Map](RoadMap)  
