@@ -6,10 +6,9 @@ _Add your signature to the notes you add so people can contact you for discussio
 _Include the version of NMS your notes refer to as the names of Unknowns change each update._  
 
 _EG._  
-  **(v1.37)**  
   **UnknownXX = short description**  
   Long description/additional notes.  
-  _~Gaticus Hax_  
+  _v1.37 ~Gaticus Hax_  
 
 _For now, there is no formality here, just try to keep things organized and consistent._  
 
