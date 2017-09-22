@@ -8,7 +8,7 @@ _EG._
   Long description/additional notes.  
   _~Gaticus Hax_  
 
-_There is no formality here, just try to keep things organized and consistent._  
+_For now, there is no formality here, just try to keep things organized and consistent._  
 
 ## MBIN Notes
 
