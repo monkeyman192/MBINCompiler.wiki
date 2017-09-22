@@ -1,6 +1,12 @@
 _Add 2 spaces to the end of a line to force a new line with single-line spacing._  
 _Preview your changes before saving._  
 
+_Add your signature to the notes you add so people can contact you for discussion._  
+_EG._  
+  **UnknownXX = short description**  
+  Long description/additional notes.  
+  _~Gaticus Hax_  
+
 ## MBIN Notes
 
 _Use the path to the MBIN relative to GAMEDATA for links._  
