@@ -1,7 +1,7 @@
-+ Unknown101C = additive adjacent bonus
-+ Unknown1020 = multiplicative adjacent bonus
-+ Unknown1024 = additive lesser adjacent bonus
-+ Unknown1028 = multiplicative lesser adjacent bonus
++ Unknown101C = "0.06" additive adjacent bonus
++ Unknown1020 = "0.04" multiplicative adjacent bonus
++ Unknown1024 = "0.05" additive lesser adjacent bonus
++ Unknown1028 = "0.03" multiplicative lesser adjacent bonus
 
 Most core/base modules, but not all, gets no adjacent bonus for themselves and gives a lesser bonus instead of the regular one to any adjacent module
 
