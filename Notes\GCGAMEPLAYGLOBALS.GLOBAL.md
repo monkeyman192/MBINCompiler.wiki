@@ -6,7 +6,3 @@
 Most core/base modules, but not all, gets no adjacent bonus for themselves and gives a lesser bonus instead of the regular one to any adjacent module
 
 -v.1.37 Ket
-
-+ Unknown1B8 = "50" Controls maximum deceleration of ships in atmosphere. (Not linear. Setting this to 10 makes the minimum speed 5)
-
--v.1.38 Dee
