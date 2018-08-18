@@ -1,1 +1,1 @@
-Version 1.57 (build 3034427)
+[Version 1.57 (build 3034427)](https://github.com/monkeyman192/MBINCompiler/wiki/Game-Files-Modified-by-Release-Version-1.57-(build-3034427))
