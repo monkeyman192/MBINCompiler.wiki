@@ -1,5 +1,9 @@
 # MBIN Header Format v0 (Vanilla NMS)
 
+See also:
+- [MBIN-Format](MBIN-Format)
+- [MBIN Header Format v1](MBIN-Header-Format-v1)
+
 | Offset | Size   | Type     | Name         |
 |--------|--------|----------|--------------|
 | 0x0000 | 0x0004 | byte[4]  | MagicID      |
