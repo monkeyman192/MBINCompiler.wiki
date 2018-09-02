@@ -1,9 +1,9 @@
 ## MBIN Header Format v2 (MBINCompiler)
 
 See also:  
-- [MBIN Format](../MBIN-Format)  
-- [MBIN Header Format v0 (Vanilla)](../MBIN-Header-Format-v0)  
-- [MBIN Header Format v1 (Vanilla)](../MBIN-Header-Format-v1)  
+- [MBIN Format](MBIN-Format)  
+- [MBIN Header Format v0 (Vanilla)](MBIN-Header-Format-v0)  
+- [MBIN Header Format v1 (Vanilla)](MBIN-Header-Format-v1)  
   
 
 | Offset | Size   | Type      | Name         |
@@ -15,7 +15,7 @@ See also:
 | 0x0018 | 0x0040 | char[64]  | TemplateName |
 | 0x0058 | 0x0008 | uint64    | MetaOffset   |
 
-**MagicID** ([Vanilla](../MBIN-Header-Format-v0#magicid))
+**MagicID** ([Vanilla](MBIN-Header-Format-v0#magicid))
 
 **FormatID**:  
 In Vanilla this is always 2500 and only requires the first 2 bytes of the int.  
@@ -33,8 +33,8 @@ instead of overwriting TemplateGUID.
 It will no longer be stored as a string. The version will be stored as 4 shorts for a total of 8 bytes.  
 Each short will store the value of the corresponding version component: Major.Minor.Release.Prerelease  
 
-**TemplateGUID** ([Vanilla](../MBIN-Header-Format-v0#templateguid))  
-**TemplateName** ([Vanilla](../MBIN-Header-Format-v0#templatename))  
+**TemplateGUID** ([Vanilla](MBIN-Header-Format-v0#templateguid))  
+**TemplateName** ([Vanilla](MBIN-Header-Format-v0#templatename))  
 
 **MetaOffset**:  
 This will have the offset from the start of the file to the end of the MBIN data, where the metadata will be stored.  
