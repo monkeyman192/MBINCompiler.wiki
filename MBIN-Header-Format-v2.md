@@ -32,7 +32,7 @@ IE. If this field is 2500, then it's format v0 or v1, otherwise the 3rd byte ind
 The libMBIN version will now be stored here, overwriting the original timestamp field
 instead of overwriting TemplateGUID.  
 It will no longer be stored as a string. The version will be stored as 4 bytes.  
-Each short will store the value of the corresponding version component: Major.Minor.Release.Prerelease  
+Each byte will store the value of the corresponding version component: Major.Minor.Release.Prerelease  
 
 **NMSVersion**:  
 The actual NMS version will now be stored here. Same byte format as APIVersion described above.
