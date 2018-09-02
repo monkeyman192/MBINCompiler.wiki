@@ -15,10 +15,10 @@ See also:
 | 0x0058 | 0x0008 | byte[8]  | Reserved     |
 
 #### MagicID:
-Same as vanilla.
+[Same as vanilla](https://github.com/monkeyman192/MBINCompiler/wiki/MBIN-Header-Format-v0#magicid).
 
 #### FormatID:
-Same as vanilla.
+[Same as vanilla](https://github.com/monkeyman192/MBINCompiler/wiki/MBIN-Header-Format-v0#formatid).
 
 #### MbinTag:
 Always "MBINCver". *This is planned to be changed in the new format.*
@@ -27,7 +27,7 @@ Always "MBINCver". *This is planned to be changed in the new format.*
 A version string in the format "XX.YY.ZZ" matching the MBINCompiler version that was used.
 
 #### TemplateName:
-Same as vanilla.
+[Same as vanilla](https://github.com/monkeyman192/MBINCompiler/wiki/MBIN-Header-Format-v0#templatename).
 
 #### Reserved:
 Not currently used.
