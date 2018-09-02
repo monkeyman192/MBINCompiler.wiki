@@ -19,9 +19,11 @@ See also:
 
 **FormatID**:  
 In Vanilla this is always 2500 and only requires the first 2 bytes of the int.  
-We will use the 3rd byte it to indicate the libMBIN format version.  
+We will use the 3rd byte to indicate the libMBIN format version.  
 For header format v2, this byte would be 2 and the value of the version
-field (uint32) would become `(2 << 16) + 2500 = 133572` (`0xC4090200` instead of `0xC4090000`).  
+field (uint32) would become:  
+`(2 << 16) + 2500 = 133572` (`0xC4090200` instead of `0xC4090000`)  
+  
 As well as what format version, this will serve to identify that the MBIN file was actually compiled with libMBIN.  
 IE. If this field is 2500, then it's format v0 or v1, otherwise the 3rd byte indicates the actual format version.  
 
