@@ -26,8 +26,8 @@ Always 2500 (integer).
 Timestamp eg. 201607201542 (decimal) on global files and older MBINs, likely removed the code that set it at some stage.
 
 #### TemplateGUID:
-Unique across templates (files using the same template share the same GUID).
-Doesn't appear to be used/required.
+Unique across templates layouts (files using the same template & version/layout of structure share the same GUID).
+Doesn't appear to be checked on load.
 
 #### TemplateName:
 The name of the template for the type of Game Component data that is stored in the MBIN file.
