@@ -90,8 +90,8 @@ convert Options:
                             The --include filter is applied before --exclude.
 
   --exclude=<Glob Pattern>[;<Glob Pattern>...]
-                            Filter all files to exclude any that match the glob patterns.
-                            A glob pattern is a filepath with wildcards.
+                            Filter all files to exclude any that match the
+                            glob patterns. A glob pattern is a filepath with wildcards.
                             The * and ? wildcard characters can be used.
                             Multiple glob patterns are separated by a semicolon.
                             The default is --exclude="LANGUAGE\*;*.GEOMETRY.*".
