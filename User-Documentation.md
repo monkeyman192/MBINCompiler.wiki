@@ -17,7 +17,7 @@ _See the [Command Line Syntax](#command-line-syntax) section below for advanced 
 
 
 ## Command Line Syntax
-(_[draft syntax v2](Command-Line-Syntax-Version2.md)_)
+(_[draft syntax v2](Command-Line-Syntax-Version-2)_)
 
 `MBINCompiler.exe [/? | /help | --help | -h]`  
 > Display the command line help info.  
