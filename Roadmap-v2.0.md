@@ -1,4 +1,9 @@
-## Split MBINCompiler into components. (in progress)
+This document provides an overview of the goals and requirements to be completed  
+for Release Version Major 2 of MBINCompiler and libMBIN.
+
+## Overview
+
+### Split MBINCompiler into components. (in progress)
 MBINCompiler will be split into separate components so that the MBIN handling code is independent from the command line application. This will allow the same code that MBINCompiler uses, to be used for other tools as well, such as a GUI.  
 
 The MBINCompiler.exe will become a simple CLI (Command Line Interface) stub for the core library (libMBIN).  
