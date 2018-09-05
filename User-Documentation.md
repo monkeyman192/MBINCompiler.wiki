@@ -18,7 +18,7 @@ To specify command line options MBINCompiler can be run from a Windows Command P
 
 Instructions for how to use the command line in general are beyond the scope of this documentation.  
 *google [Windows Command Line Execution](https://www.google.com/search?q=Windows+Command+Line+Execution)*
-*or [Windows SHortcut Command Line Options](https://www.google.com/search?q=Windows+Shortcut+Command+Line+Options)*  
+*or [Windows Shortcut Command Line Options](https://www.google.com/search?q=Windows+Shortcut+Command+Line+Options)*  
   
 
 ### Overview
