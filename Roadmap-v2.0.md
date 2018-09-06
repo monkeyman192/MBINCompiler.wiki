@@ -21,3 +21,4 @@ This list has not been feature-locked yet and is subject to change.
 | TODO   | Support position-independent parsing of fields from EXML
 | TODO   | Support for additional conversion formats
 | TODO   | Support conversion to/from specialized CheatEngine CheatTables
+| TODO   | Bump to v2.0 and begin using semantic versioning
