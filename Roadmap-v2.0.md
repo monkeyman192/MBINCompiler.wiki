@@ -1,7 +1,7 @@
 This document provides an overview of the goals and requirements to be completed  
 for Release Version Major 2 of MBINCompiler and libMBIN.
 
-Each item corresponds to a milestone.
+Each item corresponds to a milestone.  
 This list has not been feature-locked yet and is subject to change.
 
 | Status |  Brief
