@@ -16,6 +16,7 @@ This is currently subject to change.
 | TODO   | Auto-Update
 | TODO   | Automated bug reports
 | TODO   | Ability to diff or merge MBIN files of the same type
+| TODO   | New MXML format (EXML v2)
 | TODO   | Support partial/incomplete structs in EXML
 | TODO   | Support position-independent parsing of fields from EXML
 | TODO   | Support for additional conversion formats
