@@ -1,5 +1,3 @@
-## MBIN Header Format v2 (MBINCompiler)
-
 See also:  
 - [MBIN Format](MBIN-Format)  
 - [MBIN Header Format v0 (Vanilla)](MBIN-Header-Format-v0)  
