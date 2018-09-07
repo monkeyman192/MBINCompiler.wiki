@@ -1,7 +1,7 @@
 See also:  
 - [MBIN Format](MBIN-Format)  
 - [MBIN Header Format v0 (Vanilla)](MBIN-Header-Format-v0)  
-- [MBIN Header Format v1 (Vanilla)](MBIN-Header-Format-v1)  
+- [MBIN Header Format v1 (MBINCompiler)](MBIN-Header-Format-v1)  
   
 
 | Offset | Size   | Type      | Name         |
