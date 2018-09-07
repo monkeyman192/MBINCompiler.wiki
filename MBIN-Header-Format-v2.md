@@ -7,7 +7,9 @@ See also:
 | Offset | Size   | Type      | Name         |
 |--------|--------|-----------|--------------|
 | 0x0000 | 0x0004 | uint32    | MagicID      |
-| 0x0004 | 0x0004 | uint32    | FormatID     |
+| 0x0004 | 0x0004 | uint16    | NMSFormatID  |
+| 0x0006 | 0x0001 | uint8     | APIFormatID  |
+| 0x0007 | 0x0001 | uint8     | reserved     |
 | 0x0008 | 0x0004 | uint32    | APIVersion   |
 | 0x000C | 0x0002 | uint32    | NMSVersion   |
 | 0x0010 | 0x0008 | uint64    | TemplateGUID |
@@ -16,15 +18,13 @@ See also:
 
 **MagicID** ([Vanilla](MBIN-Header-Format-v0#magicid))
 
-**FormatID**:  
-In Vanilla this is always 2500 and only requires the first 2 bytes of the int.  
-We will use the 3rd byte to indicate the libMBIN format version.  
-For header format v2, this byte would be 2 and the value of the version
-field (uint32) would become:  
-`(2 << 16) + 2500 = 133572` (`0xC4090200` instead of `0xC4090000`)  
-  
-As well as what format version, this will serve to identify that the MBIN file was actually compiled with libMBIN.  
-IE. If this field is 2500, then it's format v0 or v1, otherwise the 3rd byte indicates the actual format version.  
+**NMSFormatID**:  
+This is always 2500.  
+
+**APIFormatID**:  
+This byte will indicate the libMBIN format version.  
+For header format v0 and v1 this will be 0.  
+For header format v2+ this will be 2 or higher.  
 
 **APIVersion**:  
 The libMBIN version will now be stored here, overwriting the original timestamp field
