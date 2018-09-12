@@ -28,7 +28,7 @@ Usage:
 
     MBINCompiler help
     MBINCompiler version [(-q | --quiet)] [<File>]
-    MBINCompiler [convert] [<Option>...] [<Path>...]
+    MBINCompiler [convert] [<Option>...] <Path> [<Path>...]
 
 
 Modes:
@@ -54,7 +54,7 @@ version [<Option>...] [<File>]
     decoration.
 
 
-[convert] [<Option>...] [<Path>...]
+[convert] [<Option>...] <Path> [<Path>...]
 
     This mode is the default. The convert keyword is optional.
     For each <Path>, convert all files between MBIN and EXML formats.
